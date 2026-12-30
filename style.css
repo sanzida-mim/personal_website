@@ -270,6 +270,7 @@ body {
   display: flex;
   flex-direction: column;
   justify-content: center;
+  margin: 0 1rem;
 }
 
 .particles-container {
@@ -960,7 +961,8 @@ section {
 .timeline-date {
   flex: 1;
   font-family: "Orbitron", sans-serif;
-  font-size: 1.25rem;
+  font-weight: 600;
+  font-size: 0.9rem;
   color: var(--electric-cyan);
   text-align: center;
   padding: 0 2rem;
@@ -997,7 +999,7 @@ section {
 }
 
 .timeline-desc {
-  font-size: 1.15rem;
+  font-size: 1rem;
   color: var(--text-secondary);
   line-height: 1.6;
 }
