@@ -111,7 +111,7 @@ body {
     var(--electric-cyan),
     var(--vibrant-purple)
   );
-  animation: loading 2s ease-in-out forwards;
+  animation: loading 1s ease-in-out forwards;
 }
 
 .icon {
@@ -285,7 +285,7 @@ body {
 
 .hero-content {
   max-width: 100%;
-  margin: 0 auto;
+  margin: 0 2rem;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 4rem;
@@ -402,6 +402,8 @@ body {
 .btn-primary {
   background: var(--neon-pink);
   color: white;
+  width: 50%;
+  text-align: center;
 }
 
 .btn-primary:hover {
