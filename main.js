@@ -358,7 +358,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (typingSubtitle) {
       gsap.to(typingSubtitle, {
         duration: 2,
-        text: "Front-End Developer | E-commerce PM → Tech Enthusiast",
+        text: "E-commerce Product Manager | Content Writer | AI Trainer & QA | Tech Enthusiast",
         delay: 1.5,
         ease: "none",
         onComplete: () => {

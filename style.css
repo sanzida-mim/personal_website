@@ -213,7 +213,8 @@ body {
   color: var(--text-secondary);
   text-decoration: none;
   font-family: "Orbitron", sans-serif;
-  font-size: 1.25rem;
+  font-size: 0.9rem;
+  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 1px;
   padding: 0.5rem 1rem;
@@ -843,28 +844,29 @@ section {
 
 .project-title {
   font-family: "Orbitron", sans-serif;
-  font-size: 1.3rem;
+  font-size: 1.45rem;
   margin-bottom: 1rem;
   color: var(--text-primary);
 }
 
 .project-tech {
-  font-family: "Orbitron", sans-serif;
-  font-size: 1rem;
+  font-family: "Bookman", sans-serif;
+  font-size: 1.05rem;
   color: var(--text-secondary);
   margin-bottom: 1rem;
 }
 
 .project-hover {
   font-family: "Orbitron", sans-serif;
-  font-size: 1.25rem;
+  font-size: 1.15rem;
+  font-weight: 600;
   color: var(--electric-cyan);
   margin-top: 1rem;
   opacity: 0.7;
 }
 
 .project-desc {
-  font-size: 1.25rem;
+  font-size: 1rem;
   color: var(--text-secondary);
   margin-bottom: 1.5rem;
   line-height: 1.6;
@@ -995,7 +997,7 @@ section {
 }
 
 .timeline-desc {
-  font-size: 1.25rem;
+  font-size: 1.15rem;
   color: var(--text-secondary);
   line-height: 1.6;
 }
@@ -1162,21 +1164,22 @@ section {
 }
 
 .footer-content {
-  max-width: 1200px;
+  max-width: 100%;
   margin: 0 auto;
   text-align: center;
 }
 
 .footer-logo {
   font-family: "Orbitron", sans-serif;
-  font-size: 1.8rem;
+  font-size: 3rem;
   font-weight: 900;
   color: var(--electric-cyan);
   margin-bottom: 1rem;
 }
 
 .footer-tagline {
-  font-size: 1rem;
+  font-size: 1.25rem;
+  font-weight: 400;
   color: var(--text-secondary);
   margin-bottom: 2rem;
   max-width: 600px;
@@ -1188,7 +1191,7 @@ section {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 1.5rem;
+  gap: 1rem;
   margin-bottom: 2rem;
 }
 
@@ -1196,7 +1199,8 @@ section {
   color: var(--text-secondary);
   text-decoration: none;
   font-family: "Orbitron", sans-serif;
-  font-size: 1.25rem;
+  font-weight: 600;
+  font-size: 1rem;
   transition: color 0.3s ease;
 }
 
@@ -1207,7 +1211,7 @@ section {
 .footer-social {
   display: flex;
   justify-content: center;
-  gap: 1.5rem;
+  gap: 1.75rem;
   margin-bottom: 2rem;
 }
 
@@ -1215,8 +1219,9 @@ section {
   color: var(--electric-cyan);
   text-decoration: none;
   font-family: "Orbitron", sans-serif;
-  font-size: 1.25rem;
-  padding: 0.5rem 1rem;
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 0.5rem 1.5rem;
   border: 1px solid var(--electric-cyan);
   border-radius: 4px;
   transition: all 0.3s ease;
@@ -1228,9 +1233,9 @@ section {
 }
 
 .footer-copyright {
-  font-size: 0.8rem;
+  font-size: 1rem;
   color: var(--text-secondary);
-  font-family: "Orbitron", sans-serif;
+  font-family: "Roboto", sans-serif;
 }
 
 /* Animations */
