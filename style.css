@@ -53,7 +53,7 @@ body {
   z-index: 9999;
   transition:
     opacity 0.5s ease,
-    visibility 0.5s ease;
+    visibility 0.15s ease;
 }
 
 .loading-text {
@@ -112,6 +112,14 @@ body {
     var(--vibrant-purple)
   );
   animation: loading 2s ease-in-out forwards;
+}
+
+.icon {
+  width: 70px;
+  height: 70px;
+  margin: 0 0.5rem;
+  color: var(--electric-cyan);
+  animation: float 3s ease-in-out infinite;
 }
 
 /* Custom Cursor */
@@ -204,8 +212,8 @@ body {
 .nav-link {
   color: var(--text-secondary);
   text-decoration: none;
-  font-family: "JetBrains Mono", monospace;
-  font-size: 0.9rem;
+  font-family: "Orbitron", sans-serif;
+  font-size: 1.25rem;
   text-transform: uppercase;
   letter-spacing: 1px;
   padding: 0.5rem 1rem;
@@ -274,7 +282,7 @@ body {
 }
 
 .hero-content {
-  max-width: 1200px;
+  max-width: 100%;
   margin: 0 auto;
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -311,8 +319,8 @@ body {
 }
 
 .hero-subtitle {
-  font-family: "JetBrains Mono", monospace;
-  font-size: 1.2rem;
+  font-family: "Orbitron", sans-serif;
+  font-size: 1.25rem;
   color: var(--text-secondary);
   margin-bottom: 2rem;
   min-height: 2rem;
@@ -342,8 +350,8 @@ body {
 .contact-link {
   color: var(--text-primary);
   text-decoration: none;
-  font-family: "JetBrains Mono", monospace;
-  font-size: 0.9rem;
+  font-family: "Orbitron", sans-serif;
+  font-size: 1.25rem;
   display: flex;
   align-items: center;
   gap: 0.5rem;
@@ -354,9 +362,16 @@ body {
   color: var(--electric-cyan);
 }
 
+.location-icon {
+  width: 50px;
+  height: 50px;
+  display: inline-block;
+  margin-right: 0.5rem;
+}
+
 .hero-location {
-  font-family: "JetBrains Mono", monospace;
-  font-size: 0.9rem;
+  font-family: "JetBrains Mono", roboto;
+  font-size: 1.25rem;
   color: var(--text-secondary);
   display: flex;
   align-items: center;
@@ -372,8 +387,8 @@ body {
 .btn {
   padding: 0.8rem 2rem;
   border-radius: 4px;
-  font-family: "JetBrains Mono", monospace;
-  font-weight: 500;
+  font-family: "Orbitron", sans-serif;
+  font-weight: 600;
   text-decoration: none;
   border: none;
   cursor: pointer;
@@ -412,8 +427,8 @@ body {
 .social-link {
   color: var(--text-secondary);
   text-decoration: none;
-  font-family: "JetBrains Mono", monospace;
-  font-size: 0.9rem;
+  font-family: "JetBrains Mono", roboto;
+  font-size: 1.25rem;
   position: relative;
   padding: 0.5rem 0;
 }
@@ -462,8 +477,8 @@ body {
 .image-placeholder {
   width: 100%;
   height: 100%;
-  border-radius: 50%;   /* makes the container circular */
-  overflow: hidden;     /* crops the image to the circle */
+  border-radius: 50%; /* makes the container circular */
+  overflow: hidden; /* crops the image to the circle */
   display: flex;
   justify-content: center;
   align-items: center;
@@ -472,7 +487,7 @@ body {
 .image-placeholder img {
   width: 100%;
   height: 100%;
-  object-fit: cover;    /* ensures the image fills the circle */
+  object-fit: cover; /* ensures the image fills the circle */
   display: block;
 }
 .image-glow {
@@ -512,8 +527,8 @@ body {
   flex-direction: column;
   align-items: center;
   color: var(--text-secondary);
-  font-family: "JetBrains Mono", monospace;
-  font-size: 0.8rem;
+  font-family: "Orbitron", sans-serif;
+  font-size: 1rem;
   animation: float 2s ease-in-out infinite;
   z-index: 2;
 }
@@ -621,8 +636,8 @@ section {
 
 .detail-label {
   display: block;
-  font-family: "JetBrains Mono", monospace;
-  font-size: 0.9rem;
+  font-family: "Orbitron", sans-serif;
+  font-size: 1.25rem;
   color: var(--electric-cyan);
   margin-bottom: 0.5rem;
 }
@@ -716,8 +731,8 @@ section {
 }
 
 .skill-name {
-  font-family: "JetBrains Mono", monospace;
-  font-size: 0.9rem;
+  font-family: "Orbitron", sans-serif;
+  font-size: 1.25rem;
   color: var(--text-secondary);
 }
 
@@ -834,22 +849,22 @@ section {
 }
 
 .project-tech {
-  font-family: "JetBrains Mono", monospace;
-  font-size: 0.8rem;
+  font-family: "Orbitron", sans-serif;
+  font-size: 1rem;
   color: var(--text-secondary);
   margin-bottom: 1rem;
 }
 
 .project-hover {
   font-family: "Orbitron", sans-serif;
-  font-size: 0.9rem;
+  font-size: 1.25rem;
   color: var(--electric-cyan);
   margin-top: 1rem;
   opacity: 0.7;
 }
 
 .project-desc {
-  font-size: 0.9rem;
+  font-size: 1.25rem;
   color: var(--text-secondary);
   margin-bottom: 1.5rem;
   line-height: 1.6;
@@ -862,8 +877,8 @@ section {
   color: white;
   text-decoration: none;
   border-radius: 4px;
-  font-family: "JetBrains Mono", monospace;
-  font-size: 0.9rem;
+  font-family: "Orbitron", sans-serif;
+  font-size: 1.25rem;
   transition: all 0.3s ease;
 }
 
@@ -894,7 +909,7 @@ section {
 .repo-link {
   color: var(--electric-cyan);
   text-decoration: none;
-  font-family: "JetBrains Mono", monospace;
+  font-family: "Orbitron", sans-serif;
   padding: 0.5rem 1rem;
   border: 1px solid var(--electric-cyan);
   border-radius: 4px;
@@ -942,8 +957,8 @@ section {
 
 .timeline-date {
   flex: 1;
-  font-family: "JetBrains Mono", monospace;
-  font-size: 0.9rem;
+  font-family: "Orbitron", sans-serif;
+  font-size: 1.25rem;
   color: var(--electric-cyan);
   text-align: center;
   padding: 0 2rem;
@@ -973,14 +988,14 @@ section {
 }
 
 .timeline-subtitle {
-  font-family: "JetBrains Mono", monospace;
-  font-size: 0.9rem;
+  font-family: "Orbitron", sans-serif;
+  font-size: 1.25rem;
   color: var(--electric-cyan);
   margin-bottom: 1rem;
 }
 
 .timeline-desc {
-  font-size: 0.9rem;
+  font-size: 1.25rem;
   color: var(--text-secondary);
   line-height: 1.6;
 }
@@ -1048,8 +1063,8 @@ section {
 }
 
 .detail-text {
-  font-family: "JetBrains Mono", monospace;
-  font-size: 0.9rem;
+  font-family: "Orbitron", sans-serif;
+  font-size: 1.25rem;
 }
 
 .contact-social {
@@ -1063,8 +1078,8 @@ section {
   color: var(--electric-cyan);
   text-decoration: none;
   border-radius: 4px;
-  font-family: "JetBrains Mono", monospace;
-  font-size: 0.9rem;
+  font-family: "Orbitron", sans-serif;
+  font-size: 1.25rem;
   border: 1px solid var(--electric-cyan);
   transition: all 0.3s ease;
 }
@@ -1094,7 +1109,7 @@ section {
   border-radius: 8px;
   color: var(--text-primary);
   font-family: "Inter", sans-serif;
-  font-size: 0.9rem;
+  font-size: 1.25rem;
   transition: all 0.3s ease;
 }
 
@@ -1116,9 +1131,9 @@ section {
   color: white;
   border: none;
   border-radius: 8px;
-  font-family: "JetBrains Mono", monospace;
+  font-family: "Orbitron", sans-serif;
   font-size: 1rem;
-  font-weight: 500;
+  font-weight: 600;
   cursor: pointer;
   position: relative;
   overflow: hidden;
@@ -1180,8 +1195,8 @@ section {
 .footer-link {
   color: var(--text-secondary);
   text-decoration: none;
-  font-family: "JetBrains Mono", monospace;
-  font-size: 0.9rem;
+  font-family: "Orbitron", sans-serif;
+  font-size: 1.25rem;
   transition: color 0.3s ease;
 }
 
@@ -1199,8 +1214,8 @@ section {
 .footer-social-link {
   color: var(--electric-cyan);
   text-decoration: none;
-  font-family: "JetBrains Mono", monospace;
-  font-size: 0.9rem;
+  font-family: "Orbitron", sans-serif;
+  font-size: 1.25rem;
   padding: 0.5rem 1rem;
   border: 1px solid var(--electric-cyan);
   border-radius: 4px;
@@ -1215,7 +1230,7 @@ section {
 .footer-copyright {
   font-size: 0.8rem;
   color: var(--text-secondary);
-  font-family: "JetBrains Mono", monospace;
+  font-family: "Orbitron", sans-serif;
 }
 
 /* Animations */
